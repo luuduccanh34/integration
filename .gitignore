@@ -1,0 +1,114 @@
+# .gitignore for Integration repository (Python, tooling, IDEs, OS)
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+dist/
+downloads/
+.eggs/
+*.egg-info/
+.installed.cfg
+*.egg
+pip-wheel-metadata/
+share/python-wheels/
+
+# Virtual environments
+venv/
+ENV/
+env/
+.env/
+.venv/
+.venv
+venv.bak/
+
+# Pyenv
+.python-version
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# mypy / pyright / type check caches
+.mypy_cache/
+.pyre/
+.pyright/
+
+# IDEs and editors
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.sw?
+*.iml
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sql
+*.sqlite
+
+# Secrets and keys
+*.pem
+*.key
+.env
+.env.*
+
+# Docker
+docker-compose.override.yml
+.envrc
+
+# OS generated files
+ehthumbs.db
+Icon?
+
+# Build/test artifacts
+dist/
+build/
+*.egg-info/
+coverage.xml
+
+# Python wheel/cache directories
+__pypackages__/
+
+# MinIO/local data dumps (if any)
+*.db
+
+# Kafka connector or YAML examples (keep configs out of VCS if they are environment-specific)
+# Uncomment if you generate local connector YAMLs you don't want committed
+# kafka-streaming/*.yaml
+
+# Node / frontend (if present)
+node_modules/
+
+# Temporary files
+*.tmp
+*.temp
+
+# End of file
+
